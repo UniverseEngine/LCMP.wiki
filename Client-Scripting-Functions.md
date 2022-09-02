@@ -94,3 +94,16 @@
 | font.setColor(RGBA rgba) | |
 | font.setDropColor(RGBA rgba) | |
 | font.drawFonts() | |
+
+## Functions
+| Function | Returns | Description |
+| -------- | ------- | ----------- |
+| print(String string) | |
+| addEvent(String name, function func) | |
+| addCommand(String name, function func) | |
+| bindKey(int key) | |
+| triggerEvent(String name, ...) | |
+| callRemoteFunc(String name, ...) | |
+| message(String text) | |
+| getDistance(Vector vec1, Vector vec2) | |
+| getDistance2D(Vector2D vec1, Vector2D vec2) | |
