@@ -1,5 +1,5 @@
 ## Audio
-| Function | Returns | Description |
+| Class Function | Returns | Description |
 | -------- | ------- | ----------- |
 | audio.playFrontEndSound(int id) | |
 | audio.playFrontEndTrack(int track, int flag) | |
@@ -8,7 +8,7 @@
 | audio.isMP3RadioChannelAvailable() | boolean |
 
 ## Blip
-| Function | Returns | Description |
+| Object Function | Returns | Description |
 | -------- | ------- | ----------- |
 | blip.position | object Vector |
 | blip.scale | float |
@@ -16,11 +16,11 @@
 | blip.sprite | int |
 
 ## Building
-| Function | Returns | Description |
+| Object Function | Returns | Description |
 | -------- | ------- | ----------- |
 
 ## Camera
-| Function | Returns | Description |
+| Class Function | Returns | Description |
 | -------- | ------- | ----------- |
 | camera.restore | |
 | camera.restoreWithJumpCut | |
@@ -34,12 +34,15 @@
 | -------- | ------- | ----------- |
 | getClient(int id) | |
 | getClientFromPlayerID(int id) | |
+
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
 | client.name | |
 | client.id | |
 | client.player | |
 
 ## DirectX
-| Function | Returns | Description |
+| Class Function | Returns | Description |
 | -------- | ------- | ----------- |
 | dx.drawText(String text, Rect rect, float scaleX, float scaleY, RGBA rgba, [ String fontname = "default", String alignX = "left", String alignY = "top", bool noClip = false, bool wordBreak = true ] | |
 | dx.drawRectangle(int x, int y, float width, float height, RGBA rgba) | |
@@ -48,25 +51,28 @@
 | Function | Returns | Description |
 | -------- | ------- | ----------- |
 | getElement(int id) | |
+
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
 | element.id | |
 | element.elementType | |
 | element.syncer | |
 | element.owner | |
 
 ## Entity
-| Function | Returns | Description |
+| Object Function | Returns | Description |
 | -------- | ------- | ----------- |
 | entity.model | |
 | entity.status | |
 | entity.usesCollision | |
 
 ## Explosion
-| Function | Returns | Description |
+| Class Function | Returns | Description |
 | -------- | ------- | ----------- |
 | explosion.addExplosion(Entity entity, Entity culprit, eExplosionType type, Vector pos, int lifetime) | |
 
 ## Font
-| Function | Returns | Description |
+| Class Function | Returns | Description |
 | -------- | ------- | ----------- |
 | font.printString(float x, float y, String text) | |
 | font.printStringFromBottom(float x, float y, String text) | |
@@ -109,7 +115,7 @@
 | getDistance2D(Vector2D vec1, Vector2D vec2) | float |
 
 ## GTA
-| Function | Returns | Description |
+| Class Function | Returns | Description |
 | -------- | ------- | ----------- |
 | gta.findPlayerCoors() | object Vector |
 | gta.findPlayerPed() | object PlayerPed |
