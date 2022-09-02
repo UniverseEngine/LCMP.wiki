@@ -105,5 +105,23 @@
 | triggerEvent(String name, ...) | |
 | callRemoteFunc(String name, ...) | |
 | message(String text) | |
-| getDistance(Vector vec1, Vector vec2) | |
-| getDistance2D(Vector2D vec1, Vector2D vec2) | |
+| getDistance(Vector vec1, Vector vec2) | float |
+| getDistance2D(Vector2D vec1, Vector2D vec2) | float |
+
+## GTA
+| Function | Returns | Description |
+| -------- | ------- | ----------- |
+| gta.findPlayerCoors() | object Vector |
+| gta.findPlayerPed() | object PlayerPed |
+| gta.respawnPlayer(Vector pos, float heading) | |
+| gta.createPickup(int model, Vector pos, int type) | |
+| gta.createMarker(bool isSet, int type, Vector pos, float size, RGBA rgba, int pulsePeriod, float pulseFraction, int rotateRate) | |
+| gta.createBlip(Vector pos, float size, int color, int sprite, Entity entity) | |
+| gta.removeNearestBuilding(Vector pos, float radius, int model) | |
+| gta.restoreNearestBuilding(Vector pos, float radius, int model) | |
+| gta.swapNearestBuilding(Vector pos, float radius, int model, int newmodel) | |
+| gta.openGarage(int id) | |
+| gta.closeGarage(int id) | |
+| gta.isBoat(int model) | |
+| gta.setWeather(int weather) | |
+| gta.setGameClock(int hour, int min) | |
