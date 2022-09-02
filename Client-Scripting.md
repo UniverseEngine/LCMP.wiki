@@ -5,6 +5,6 @@
 | audio.playFrontEndTrack(int track, int flag) | |
 | audio.stopFrontEndTrack() |  |
 | audio.playOneShot(int audioEntityId, int oneShot, float volume) | |
-| audio.isMP3RadioChannelAvailable | boolean |
+| audio.isMP3RadioChannelAvailable() | boolean |
 
 
