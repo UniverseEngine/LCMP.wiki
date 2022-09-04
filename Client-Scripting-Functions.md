@@ -8,6 +8,10 @@
 | audio.isMP3RadioChannelAvailable() | boolean |
 
 ## Blip
+| Function | Returns | Description |
+| -------- | ------- | ----------- |
+| createBlip(Vector pos, float size, int color, int sprite, Entity entity) | |
+
 | Object Function | Returns | Description |
 | -------- | ------- | ----------- |
 | blip.position | object Vector |
@@ -71,6 +75,18 @@
 | -------- | ------- | ----------- |
 | explosion.addExplosion(Entity entity, Entity culprit, eExplosionType type, Vector pos, int lifetime) | |
 
+## Fire
+| Function | Returns | Description |
+| -------- | ------- | ----------- |
+| createFire(Vector pos, bool propagation, float strength) | |
+
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| fire.extinguish() | | Extinguishes the fire
+| fire.position | object Vector |
+| fire.propagation | bool |
+| fire.strength | float |
+
 ## Font
 | Class Function | Returns | Description |
 | -------- | ------- | ----------- |
@@ -122,7 +138,6 @@
 | gta.respawnPlayer(Vector pos, float heading) | |
 | gta.createPickup(int model, Vector pos, int type) | |
 | gta.createMarker(bool isSet, int type, Vector pos, float size, RGBA rgba, int pulsePeriod, float pulseFraction, int rotateRate) | |
-| gta.createBlip(Vector pos, float size, int color, int sprite, Entity entity) | |
 | gta.removeNearestBuilding(Vector pos, float radius, int model) | |
 | gta.restoreNearestBuilding(Vector pos, float radius, int model) | |
 | gta.swapNearestBuilding(Vector pos, float radius, int model, int newmodel) | |
@@ -131,3 +146,12 @@
 | gta.isBoat(int model) | |
 | gta.setWeather(int weather) | |
 | gta.setGameClock(int hour, int min) | |
+
+## Loader
+| Class Function | Returns | Description |
+| -------- | ------- | ----------- |
+| loader.loadVehicleXml(string path) | bool |
+| loader.loadHud(string path) | bool |
+| loader.loadWeaponDat(string path) | bool |
+| loader.loadWeaponDat(string path) | bool |
+| loader.loadWeaponDat(string path) | bool |
