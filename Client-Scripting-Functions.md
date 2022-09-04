@@ -153,5 +153,33 @@
 | loader.loadVehicleXml(string path) | bool |
 | loader.loadHud(string path) | bool |
 | loader.loadWeaponDat(string path) | bool |
-| loader.loadWeaponDat(string path) | bool |
-| loader.loadWeaponDat(string path) | bool |
+| loader.loadTimeCycleDat(string path) | bool |
+| loader.loadHandlingCfg(string path) | bool |
+| loader.swapDFF(string modelname, string path) | bool |
+| loader.swapTXD(string modelname, string path) | bool |
+| loader.swapCOL(string modelname, string path) | bool |
+| loader.loadRadarSprite(string path) | bool |
+
+## Marker
+| Function | Returns | Description |
+| -------- | ------- | ----------- |
+| createMarker(bool isSet, int type, Vector position, float size, RGBA rgba, int pulsePeriod, float pulseFraction, int rotateRate) | |
+
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| marker.position | object Vector |
+| marker.type | int |
+| marker.size | float |
+| marker.color | object RGBA |
+| marker.pulsePeriod | int |
+| marker.pulseFraction | float |
+| marker.rotateRate | int |
+
+## Messages
+| Class Function | Returns | Description |
+| -------- | ------- | ----------- |
+| messages.pager(string msg, int speed, int priority) | |
+| messages.clear() | |
+| messages.clearSmallMessagesOnly() | |
+| messages.small(string msg, int time, int pos) | |
+| messages.big(string msg, int time, int style) | |
