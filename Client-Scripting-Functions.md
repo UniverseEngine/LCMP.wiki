@@ -121,8 +121,8 @@
 | Function | Returns | Description |
 | -------- | ------- | ----------- |
 | print(String string) | |
-| addEvent(String name, function func) | |
-| addCommand(String name, function func) | |
+| addEventHandler(String name, function func) | |
+| addCommandHandler(String name, function func) | |
 | bindKey(int key) | |
 | triggerEvent(String name, ...) | |
 | callRemoteFunc(String name, ...) | |
