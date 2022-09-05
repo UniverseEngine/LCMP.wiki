@@ -1,6 +1,6 @@
 ## Audio
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | audio.playFrontEndSound(int id) | |
 | audio.playFrontEndTrack(int track, int flag) | |
 | audio.stopFrontEndTrack() |  |
@@ -13,7 +13,7 @@
 | createBlip(Vector pos, float size, int color, int sprite, Entity entity) | |
 
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | blip.position | object Vector |
 | blip.scale | float |
 | blip.color | object RGBA |
@@ -21,11 +21,11 @@
 
 ## Building
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 
 ## Camera
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | camera.restore | |
 | camera.restoreWithJumpCut | |
 | camera.setFadeColour(int r, int g, int b) | |
@@ -40,14 +40,14 @@
 | getClientFromPlayerID(int id) | |
 
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | client.name | |
 | client.id | |
 | client.player | |
 
 ## DirectX
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | dx.drawText(String text, Rect rect, float scaleX, float scaleY, RGBA rgba, [ String fontname = "default", String alignX = "left", String alignY = "top", bool noClip = false, bool wordBreak = true ] | |
 | dx.drawRectangle(int x, int y, float width, float height, RGBA rgba) | |
 
@@ -57,7 +57,7 @@
 | getElement(int id) | |
 
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | element.id | |
 | element.elementType | |
 | element.syncer | |
@@ -65,7 +65,7 @@
 
 ## Entity
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | entity.model | |
 | entity.status | |
 | entity.usesCollision | |
@@ -76,7 +76,7 @@
 | createFire(Vector pos, bool propagation, float strength) | |
 
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | fire.extinguish() | | Extinguishes the fire
 | fire.position | object Vector |
 | fire.propagation | bool |
@@ -84,7 +84,7 @@
 
 ## Font
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | font.printString(float x, float y, String text) | |
 | font.printStringFromBottom(float x, float y, String text) | |
 | font.setScale(float x, float y) | |
@@ -127,7 +127,7 @@
 
 ## GTA
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | gta.findPlayerCoors() | object Vector |
 | gta.findPlayerPed() | object PlayerPed |
 | gta.respawnPlayer(Vector pos, float heading) | |
@@ -145,7 +145,7 @@
 
 ## Loader
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | loader.loadVehicleXml(string path) | bool |
 | loader.loadHud(string path) | bool |
 | loader.loadWeaponDat(string path) | bool |
@@ -162,7 +162,7 @@
 | createMarker(bool isSet, int type, Vector position, float size, RGBA rgba, int pulsePeriod, float pulseFraction, int rotateRate) | |
 
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | marker.position | object Vector |
 | marker.type | int |
 | marker.size | float |
@@ -173,7 +173,7 @@
 
 ## Messages
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | messages.pager(string msg, int speed, int priority) | |
 | messages.clear() | |
 | messages.clearSmallMessagesOnly() | |
@@ -182,7 +182,7 @@
 
 ## Object
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | object.uprootLimit | |
 | object.isPickup | |
 | object.glassCracked | |
@@ -199,7 +199,7 @@
 
 ## Ped
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | ped.pedState | |
 | ped.health | |
 | ped.armour | |
@@ -215,7 +215,7 @@
 
 ## Physical
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | physical.moveSpeed | |
 | physical.turnSpeed | |
 | physical.moveFriction | |
@@ -224,31 +224,31 @@
 
 ## Pickup
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | pickup.model | |
 | pickup.position | |
 | pickup.type | |
 
 ## Placeable
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | placeable.position | |
 | placeable.heading | |
 
 ## PlayerPed
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | playerped.wantedLevel | |
 | playerped.money | |
 | playerped.infiniteSprint | |
 
 ## Sound
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | sound.open(string path) | |
 
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | sound.status | |
 | sound.position | |
 | sound.play() | |
@@ -259,24 +259,24 @@
 
 ## Sprite2d
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | sprite2d.drawRect(Rect rect, RGBA rgba) | |
 
 ## Sprite
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | sprite.calcScreenCoors(Vector vec, bool farClip) | |
 | sprite.renderOneXLUSprite(Vector vec, float w, float h, RGBA rgba, int intens, float recipz) | |
 
 ## Timer
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | timer.getTimeInMilliseconds() | |
 | timer.getPreviousTimeInMilliseconds() | |
 
 ## Vehicle
 | Object Function | Returns | Description |
-| -------- | ------- | ----------- |
+| --------------- | ------- | ----------- |
 | vehicle.colour1 | |
 | vehicle.colour2 | |
 | vehicle.alarm | |
@@ -292,7 +292,7 @@
 
 ## World
 | Class Function | Returns | Description |
-| -------- | ------- | ----------- |
+| -------------- | ------- | ----------- |
 | world.add(Entity ent) | |
 | world.remove(Entity ent) | |
 | world.findGroundZFor3DCoord(Vector vec) | |
