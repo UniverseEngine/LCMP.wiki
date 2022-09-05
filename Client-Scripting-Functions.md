@@ -70,11 +70,6 @@
 | entity.status | |
 | entity.usesCollision | |
 
-## Explosion
-| Class Function | Returns | Description |
-| -------- | ------- | ----------- |
-| explosion.addExplosion(Entity entity, Entity culprit, eExplosionType type, Vector pos, int lifetime) | |
-
 ## Fire
 | Function | Returns | Description |
 | -------- | ------- | ----------- |
@@ -146,6 +141,7 @@
 | gta.isBoat(int model) | |
 | gta.setWeather(int weather) | |
 | gta.setGameClock(int hour, int min) | |
+| gta.addExplosion(Entity entity, Entity culprit, eExplosionType type, Vector pos, int lifetime) | |
 
 ## Loader
 | Class Function | Returns | Description |
@@ -183,3 +179,123 @@
 | messages.clearSmallMessagesOnly() | |
 | messages.small(string msg, int time, int pos) | |
 | messages.big(string msg, int time, int style) | |
+
+## Object
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| object.uprootLimit | |
+| object.isPickup | |
+| object.glassCracked | |
+| object.glassBroken | |
+| object.useVehicleColours | |
+| object.collisionDamageMultiplier | |
+| object.collisionDamageEffect | |
+| object.specialCollisionResponseCases | |
+| object.cameraToAvoidThisObject | |
+| object.endOfLifeTime | |
+| object.refModelIndex | |
+| object.colour1 | |
+| object.colour2 | |
+
+## Ped
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| ped.pedState | |
+| ped.health | |
+| ped.armour | |
+| ped.rotationCur | |
+| ped.rotationDest | |
+| ped.vehicle | |
+| ped.inVehicle | |
+| ped.pedType | |
+| ped.currentWeapon | |
+| ped.wepSkills | |
+| ped.wepAccuracy | |
+| ped.kindaStayInSamePlace | |
+
+## Physical
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| physical.moveSpeed | |
+| physical.turnSpeed | |
+| physical.moveFriction | |
+| physical.turnFriction | |
+| physical.audioEntityId | |
+
+## Pickup
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| pickup.model | |
+| pickup.position | |
+| pickup.type | |
+
+## Placeable
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| placeable.position | |
+| placeable.heading | |
+
+## PlayerPed
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| playerped.wantedLevel | |
+| playerped.money | |
+| playerped.infiniteSprint | |
+
+## Sound
+| Class Function | Returns | Description |
+| -------- | ------- | ----------- |
+| sound.open(string path) | |
+
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| sound.status | |
+| sound.position | |
+| sound.play() | |
+| sound.pause() | |
+| sound.resume() | |
+| sound.close() | |
+| sound.setVolume(float vol) | |
+
+## Sprite2d
+| Class Function | Returns | Description |
+| -------- | ------- | ----------- |
+| sprite2d.drawRect(Rect rect, RGBA rgba) | |
+
+## Sprite
+| Class Function | Returns | Description |
+| -------- | ------- | ----------- |
+| sprite.calcScreenCoors(Vector vec, bool farClip) | |
+| sprite.renderOneXLUSprite(Vector vec, float w, float h, RGBA rgba, int intens, float recipz) | |
+
+## Timer
+| Class Function | Returns | Description |
+| -------- | ------- | ----------- |
+| timer.getTimeInMilliseconds() | |
+| timer.getPreviousTimeInMilliseconds() | |
+
+## Vehicle
+| Object Function | Returns | Description |
+| -------- | ------- | ----------- |
+| vehicle.colour1 | |
+| vehicle.colour2 | |
+| vehicle.alarm | |
+| vehicle.driver | |
+| vehicle.numPassengers | |
+| vehicle.locked | |
+| vehicle.engineOn | |
+| vehicle.canBeDamaged | |
+| vehicle.health | |
+| vehicle.getPassenger(int id) | |
+| vehicle.isSphereTouchingVehicle(Vector vec, float radius) | |
+| vehicle.setHydraulics(bool status) | |
+
+## World
+| Class Function | Returns | Description |
+| -------- | ------- | ----------- |
+| world.add(Entity ent) | |
+| world.remove(Entity ent) | |
+| world.findGroundZFor3DCoord(Vector vec) | |
+| world.findGroundZForCoord(Vector vec) | |
+| world.processLineOfSight(Vector vec1, Vector vec2, bool checkBuildings, bool checkVehicles, bool checkPeds, bool checkObjects, bool checkDummies, bool ignoreSeeThrough, bool ignoreSomeObjects) | |
+| world.findObjectsInRange(Vector vec, float radius, bool ignoreZ, bool checkBuildings, bool checkVehicles, bool checkPeds, bool checkObjects, bool checkDummies) | |
